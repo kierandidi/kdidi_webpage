@@ -3,7 +3,23 @@ layout: welcome
 title: Publications
 ---
 
-[Download the publication list (PDF)](/assets/Publication_List_Kieran_Didi.pdf) · [Download my CV (PDF)]({{ '/assets/CV_Kieran_Didi.pdf' | relative_url }})
+<div class="publication-summary">
+  <p><strong>2,216</strong> citations <span>·</span> h-index <strong>20</strong> <span>·</span> <a href="https://scholar.google.com/citations?user=KxQAWKQAAAAJ&amp;hl=en">Google Scholar</a> <time datetime="2026-12-17">17 December 2026</time></p>
+  <p><a href="{{ '/assets/Publication_List_Kieran_Didi.pdf' | relative_url }}">Publication list (PDF)</a> <span>·</span> <a href="{{ '/assets/CV_Kieran_Didi.pdf' | relative_url }}">CV (PDF)</a></p>
+</div>
+
+{% assign publication_groups = site.data.resume.publications | group_by: 'category' %}
+<nav class="publication-contents" aria-label="On this page">
+  <strong>On this page</strong>
+  <ul>
+    {% for group in publication_groups %}
+    <li><a href="#{{ group.name | slugify }}">{{ group.name | escape }}</a></li>
+    {% endfor %}
+    <li><a href="#selected-talks-and-presentations">Talks and presentations</a></li>
+    <li><a href="#reviewing">Reviewing</a></li>
+    <li><a href="#teaching">Teaching</a></li>
+  </ul>
+</nav>
 
 \* Equal contribution.
 
