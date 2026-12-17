@@ -35,6 +35,41 @@ transition: border-color 0.5s ease;
 }
 }
 
+.publication-summary {
+  p { margin: 0 0 .4rem; }
+  span { margin: 0 .25em; }
+  time {
+    display: inline-block;
+    margin-left: .5em;
+    font-size: .85em;
+    color: var(--gray-text);
+  }
+}
+
+.publication-contents {
+  margin: 1.4rem 0 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  font-size: .92rem;
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(12em, 1fr));
+    gap: .35rem 1rem;
+    padding: 0;
+    margin: .55rem 0 0;
+    list-style: none;
+  }
+
+  a { display: inline-block; padding: .15rem 0; }
+}
+
+.publication-section h2,
+#selected-talks-and-presentations, #reviewing, #teaching {
+  scroll-margin-top: 5rem;
+}
+
 .publication-list {
   list-style: none;
   padding-left: 0;

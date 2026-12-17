@@ -270,7 +270,13 @@
         "Christian Dallago",
         "Rhiju Das"
       ],
-      "category": "Preprints"
+      "category": "Preprints",
+      "resources": {
+        "Webpage": "https://research.nvidia.com/labs/dbr/assets/pages/nucleo/",
+        "Code": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+        "Demo": "https://huggingface.co/spaces/chaitjo/nucleo",
+        "Models": "https://huggingface.co/RNA-Structure-AI-HHMI/nucleo"
+      }
     },
     {
       "name": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
@@ -296,6 +302,7 @@
       ],
       "category": "Preprints",
       "resources": {
+        "PDF": "https://arxiv.org/pdf/2611.21857",
         "Webpage": "https://rosettacommons.github.io/tmol/latest/",
         "Code": "https://github.com/RosettaCommons/tmol"
       }
@@ -370,6 +377,11 @@
       ],
       "category": "Preprints",
       "resources": {
+        "Webpage": "https://rfd4-proteina.org/",
+        "Code": "https://github.com/RosettaCommons/RFD4-Proteina",
+        "Models": "https://huggingface.co/nvidia/RFD4-Proteina",
+        "Blog": "https://www.ipd.uw.edu/2026/11/the-communal-brain-behind-rfd4-proteina/",
+        "Hugging Face": "https://huggingface.co/blog/nvidia/rfd4-proteina-protein-design",
         "Press": "https://newsroom.uw.edu/news-releases/researchers-achieve-major-advance-in-protein-design/"
       }
     },
@@ -413,7 +425,7 @@
     },
     {
       "name": "Adapting biological mechanisms for agentic protein design",
-      "url": "https://research.nvidia.com/labs/dbr/assets/pages/bindclaw/",
+      "url": "https://research.nvidia.com/labs/dbr/assets/pages/bindclaw/assets/bindclaw-paper.pdf",
       "publisher": "preprint",
       "releaseDate": "2026",
       "authors": [
@@ -423,7 +435,10 @@
         "Kyle Gion",
         "Christian Dallago*"
       ],
-      "category": "Preprints"
+      "category": "Preprints",
+      "resources": {
+        "Webpage": "https://research.nvidia.com/labs/dbr/assets/pages/bindclaw/"
+      }
     },
     {
       "name": "Fast remote nucleotide sequence alignment with Riboseek",
@@ -441,7 +456,9 @@
       ],
       "category": "Preprints",
       "resources": {
-        "Code": "https://github.com/steineggerlab/riboseek"
+        "Code": "https://github.com/steineggerlab/riboseek",
+        "Analysis": "https://github.com/steineggerlab/riboseek-analysis",
+        "Dataset": "https://zenodo.org/records/21675713"
       }
     },
     {
@@ -501,7 +518,8 @@
       "category": "Preprints",
       "resources": {
         "Webpage": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-        "Code": "https://github.com/NVIDIA-Digital-Bio/proteina-complexa"
+        "Code": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+        "Independent study": "https://www.muni.bio/research/closing-the-autoresearch-loop"
       }
     },
     {
@@ -554,6 +572,7 @@
       "category": "Preprints",
       "resources": {
         "Webpage": "https://alphafold.ebi.ac.uk/",
+        "Downloads": "https://alphafold.ebi.ac.uk/download",
         "Press": "https://www.ebi.ac.uk/about/news/technology-and-innovation/first-complexes-alphafold-database/"
       }
     },
@@ -588,7 +607,7 @@
     },
     {
       "name": "Accelerating Biomolecular Modeling with AtomWorks and RF3",
-      "url": "https://www.biorxiv.org/content/10.1101/2025.08.14.670328v2.abstract",
+      "url": "https://doi.org/10.1101/2025.08.14.670328",
       "publisher": "bioRxiv",
       "releaseDate": "2025",
       "authors": [
@@ -625,7 +644,10 @@
       ],
       "category": "Preprints",
       "resources": {
+        "Webpage": "https://rosettacommons.github.io/atomworks/latest/",
         "Code": "https://github.com/RosettaCommons/atomworks",
+        "RF3 code": "https://github.com/RosettaCommons/foundry/tree/production/models/rf3",
+        "Examples": "https://rosettacommons.github.io/atomworks/latest/auto_examples/index.html",
         "Video": "https://www.youtube.com/watch?v=Jyv7a1LhBwE"
       }
     },
@@ -646,7 +668,9 @@
       ],
       "category": "Preprints",
       "resources": {
+        "PDF": "https://arxiv.org/pdf/2502.12479",
         "Code": "https://github.com/blt2114/MotifBench",
+        "Benchmark data": "https://zenodo.org/records/14731790",
         "Video": "https://www.youtube.com/watch?v=YLIBvA1dsQ4"
       }
     },
@@ -752,14 +776,15 @@
       ],
       "category": "Preprints",
       "resources": {
+        "PDF": "https://arxiv.org/pdf/2411.10548",
         "Webpage": "https://docs.nvidia.com/bionemo-framework/latest/main/about/overview/index.html",
-        "Code": "https://github.com/NVIDIA/bionemo-framework",
+        "Code": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes/tree/v2.7",
         "Press": "https://nvidianews.nvidia.com/news/nvidia-opens-bionemo-to-scale-digital-biology-for-global-biopharma-and-scientific-industry"
       }
     },
     {
       "name": "BioModelsML: Building a FAIR and reproducible collection of machine learning models in life sciences and medicine for easy reuse",
-      "url": "https://www.biorxiv.org/content/10.1101/2023.05.22.540599v1",
+      "url": "https://doi.org/10.1101/2023.05.22.540599",
       "publisher": "bioRxiv",
       "releaseDate": "2023",
       "authors": [
@@ -775,7 +800,7 @@
       ],
       "category": "Preprints",
       "resources": {
-        "Webpage": "https://www.ebi.ac.uk/biomodels/"
+        "Webpage": "https://www.biomodels.org/"
       }
     },
     {
@@ -869,8 +894,9 @@
       ],
       "category": "Journal articles",
       "resources": {
-        "Code": "https://github.com/RosettaCommons/foundry",
-        "Video": "https://www.youtube.com/watch?v=Y8-V7HH9Hr4",
+        "Webpage": "https://rosettacommons.github.io/foundry/",
+        "Code": "https://github.com/RosettaCommons/foundry/tree/production/models/rfd3",
+        "Video": "https://www.youtube.com/watch?v=0JyPWQ1FBow",
         "Blog": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/"
       }
     },
@@ -906,6 +932,8 @@
       ],
       "category": "Journal articles",
       "resources": {
+        "Code": "https://github.com/hojaec/RFD2_MI_cysteine_protease_pipeline",
+        "Analysis": "https://github.com/hojaec/Cysteine-protease-data-analysis",
         "Press": "https://newsroom.uw.edu/news-releases/molecular-scissors-open-path-to-new-therapies"
       }
     },
@@ -946,6 +974,7 @@
       ],
       "category": "Journal articles",
       "resources": {
+        "Code & data": "https://zenodo.org/records/22654831",
         "Press": "https://newsroom.uw.edu/news-releases/molecular-scissors-open-path-to-new-therapies"
       }
     },
@@ -974,12 +1003,14 @@
       ],
       "category": "Journal articles",
       "resources": {
+        "OpenFold code": "https://github.com/aqlaboratory/openfold",
+        "Documentation": "https://openfold.readthedocs.io/en/latest/Inference.html#speeding-up-inference-with-tensorrt",
         "Blog": "https://developer.nvidia.com/blog/accelerate-protein-structure-inference-over-100x-with-nvidia-rtx-pro-6000-blackwell-server-edition/"
       }
     },
     {
       "name": "Predicting PROTAC off-target effects via warhead involvement levels in drug–target interactions using graph attention neural networks",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2001037025004301",
+      "url": "https://doi.org/10.1016/j.csbj.2025.10.028",
       "publisher": "Computational and Structural Biotechnology Journal",
       "releaseDate": "2025",
       "authors": [
@@ -1012,8 +1043,8 @@
       ],
       "category": "Journal articles",
       "resources": {
-        "Webpage": "https://mmseqs.com/",
         "Code": "https://github.com/soedinglab/MMseqs2",
+        "Documentation": "https://github.com/soedinglab/MMseqs2/wiki#gpu-accelerated-search",
         "Blog": "https://developer.nvidia.com/blog/boost-alphafold2-protein-structure-prediction-with-gpu-accelerated-mmseqs2/"
       }
     },
@@ -1040,7 +1071,9 @@
       "category": "Journal articles",
       "resources": {
         "Code": "https://github.com/arneschneuing/DiffSBDD",
-        "Video": "https://www.youtube.com/watch?v=H-NcX6xrpZY&t=336s"
+        "Models": "https://zenodo.org/records/8183747",
+        "Video": "https://www.youtube.com/watch?v=H-NcX6xrpZY&t=336s",
+        "Preprint": "https://arxiv.org/abs/2210.13695"
       }
     },
     {
@@ -1066,8 +1099,8 @@
       "category": "Journal articles",
       "resources": {
         "Code": "https://github.com/t7morgen/misato-dataset",
-        "Press": "https://www.nature.com/articles/s43588-024-00631-6",
-        "Dataset": "https://zenodo.org/records/7711953"
+        "Dataset": "https://zenodo.org/records/7711953",
+        "Commentary": "https://www.nature.com/articles/s43588-024-00631-6"
       }
     },
     {
@@ -1107,7 +1140,9 @@
       ],
       "category": "Journal articles",
       "resources": {
-        "Code": "https://gitlab.developers.cam.ac.uk/ch/sormanni/abnativ"
+        "Code": "https://gitlab.developers.cam.ac.uk/ch/sormanni/abnativ",
+        "Dataset": "https://gitlab.developers.cam.ac.uk/ch/sormanni/abnativ/-/tree/main/datasets",
+        "Archive": "https://zenodo.org/records/10171047"
       }
     },
     {
@@ -1159,7 +1194,8 @@
       "category": "Journal articles",
       "note": "Also presented at ICML SPIGM, 2024.",
       "resources": {
-        "Code": "https://github.com/rish-16/rna-backbone-design"
+        "Code": "https://github.com/rish-16/rna-backbone-design",
+        "Preprint": "https://arxiv.org/abs/2406.13839"
       }
     },
     {
@@ -1180,8 +1216,7 @@
         "Emine Kucukbenli",
         "Arash Vahdat"
       ],
-      "category": "Conference papers",
-      "note": "Accepted"
+      "category": "Conference papers"
     },
     {
       "name": "Proteina-Reforza: Reinforcement Learning Protein Binder Design",
@@ -1207,8 +1242,7 @@
         "Arash Vahdat",
         "Karsten Kreis"
       ],
-      "category": "Conference papers",
-      "note": "Accepted"
+      "category": "Conference papers"
     },
     {
       "name": "Ctrl-P: Multi-Scenario Generative Protein Design via Preference Alignment",
@@ -1224,8 +1258,7 @@
         "Arash Vahdat",
         "Kieran Didi"
       ],
-      "category": "Conference papers",
-      "note": "Accepted"
+      "category": "Conference papers"
     },
     {
       "name": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
@@ -1244,8 +1277,7 @@
         "Hanqi Feng",
         "David Baker"
       ],
-      "category": "Conference papers",
-      "note": "Accepted"
+      "category": "Conference papers"
     },
     {
       "name": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
@@ -1266,6 +1298,7 @@
       ],
       "category": "Conference papers",
       "resources": {
+        "PDF": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/didi26a/didi26a.pdf",
         "Webpage": "https://flip.protein.properties/",
         "Code": "https://github.com/J-SNACKKB/FLIP",
         "Dataset": "https://zenodo.org/records/18433203"
@@ -1294,10 +1327,12 @@
       ],
       "category": "Conference papers",
       "resources": {
+        "PDF": "https://proceedings.iclr.cc/paper_files/paper/2026/file/639d992f819c2b40387d4d5170b8ffd7-Paper-Conference.pdf",
         "Webpage": "https://research.nvidia.com/labs/genair/proteina-complexa/",
-        "Code": "https://github.com/NVIDIA-Digital-Bio/proteina-complexa",
+        "Code": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
         "Video · ML4PE": "https://www.youtube.com/watch?v=DaOlUqlVxik",
-        "Video · Valence Labs": "https://www.youtube.com/watch?v=-XNMSnFUPjk"
+        "Video · Valence Labs": "https://www.youtube.com/watch?v=-XNMSnFUPjk",
+        "Blog": "https://developer.nvidia.com/blog/designing-protein-binders-using-the-generative-model-proteina-complexa/"
       }
     },
     {
@@ -1318,8 +1353,9 @@
       ],
       "category": "Conference papers",
       "resources": {
+        "PDF": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e1734c47c0cc899021060d88f69dc65-Paper-Conference.pdf",
         "Webpage": "https://research.nvidia.com/labs/genair/la-proteina/",
-        "Code": "https://github.com/NVIDIA-Digital-Bio/la-proteina",
+        "Code": "https://github.com/NVIDIA-BioNeMo/la-proteina",
         "Video": "https://www.youtube.com/watch?v=kA6-x5CpJIU"
       }
     },
@@ -1339,7 +1375,9 @@
       ],
       "category": "Conference papers",
       "resources": {
-        "Code": "https://github.com/tsa87/cgflow"
+        "PDF": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/shen25b/shen25b.pdf",
+        "Code": "https://github.com/tsa87/cgflow",
+        "Press": "https://www.sfu.ca/fas/computing/news-events/news/2025/july/new-sfu-study-transforms-drug-design--promises-faster-life-savin.html"
       }
     },
     {
@@ -1362,8 +1400,9 @@
       ],
       "category": "Conference papers",
       "resources": {
+        "PDF": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f4e9121ad30cd4e5528042fbfd835b3f-Paper-Conference.pdf",
         "Webpage": "https://research.nvidia.com/labs/genair/proteina/",
-        "Code": "https://github.com/NVIDIA-Digital-Bio/proteina/",
+        "Code": "https://github.com/NVIDIA-BioNeMo/proteina",
         "Video": "https://www.youtube.com/watch?v=Y2dRj9_ZEHw"
       }
     },
@@ -1384,7 +1423,11 @@
         "Urszula Julia Komorowska",
         "Pietro Lio"
       ],
-      "category": "Conference papers"
+      "category": "Conference papers",
+      "resources": {
+        "PDF": "https://proceedings.neurips.cc/paper_files/paper/2024/file/22d258dfbdf840ccbf266bbc545dd95f-Paper-Conference.pdf",
+        "Code": "https://github.com/alexdenker/DEFT"
+      }
     },
     {
       "name": "Dynamics-Informed Protein Design with Structure Conditioning",
@@ -1401,7 +1444,7 @@
       ],
       "category": "Conference papers",
       "resources": {
-        "Webpage": "https://openreview.net/forum?id=jZPqf2G9Sw"
+        "Code": "https://github.com/ujk21/dyn-informed"
       }
     },
     {
@@ -1424,12 +1467,16 @@
       ],
       "category": "Conference papers",
       "resources": {
-        "Code": "https://github.com/a-r-j/ProteinWorkshop"
+        "PDF": "https://proceedings.iclr.cc/paper_files/paper/2024/file/6d6f9908ea35313dd7566f5ce8c6e815-Paper-Conference.pdf",
+        "Webpage": "https://proteins.sh/",
+        "Code": "https://github.com/a-r-j/ProteinWorkshop",
+        "Dataset": "https://zenodo.org/records/8282470",
+        "Models": "https://zenodo.org/records/8287754"
       }
     },
     {
       "name": "Flows, straight but not so fast: Exploring the design space of Rectified Flows in Protein Design",
-      "url": "https://openreview.net/pdf/abe94d2f9446dab1e5bff1b7a2ea121c043ad986.pdf",
+      "url": "https://arxiv.org/abs/2510.24732",
       "publisher": "ICML GenBio",
       "releaseDate": "2025",
       "authors": [
@@ -1439,11 +1486,14 @@
         "Kieran Didi",
         "Pietro Lio"
       ],
-      "category": "Workshop papers"
+      "category": "Workshop papers",
+      "resources": {
+        "PDF": "https://arxiv.org/pdf/2510.24732"
+      }
     },
     {
       "name": "Consistent Synthetic Sequences Unlock Structural Diversity in Fully Atomistic De Novo Protein Design",
-      "url": "https://openreview.net/pdf/0e4002289fe69955fa6da8bd2b75d3d0ced39f58.pdf",
+      "url": "https://arxiv.org/abs/2512.01976",
       "publisher": "NeurIPS AI4Science",
       "releaseDate": "2025",
       "authors": [
@@ -1459,7 +1509,10 @@
         "Emine Kucukbenli",
         "Karsten Kreis"
       ],
-      "category": "Workshop papers"
+      "category": "Workshop papers",
+      "resources": {
+        "PDF": "https://arxiv.org/pdf/2512.01976"
+      }
     },
     {
       "name": "A framework for conditional diffusion modelling with applications in motif scaffolding for protein design",
@@ -1477,7 +1530,8 @@
       ],
       "category": "Workshop papers",
       "resources": {
-        "Video": "https://www.youtube.com/watch?v=GrtWwD8pPWY"
+        "Video": "https://www.youtube.com/watch?v=GrtWwD8pPWY",
+        "Preprint": "https://arxiv.org/abs/2312.09236"
       }
     },
     {
@@ -1496,6 +1550,7 @@
       ],
       "category": "Workshop papers",
       "resources": {
+        "PDF": "https://arxiv.org/pdf/2308.07413",
         "Code": "https://github.com/cch1999/posecheck"
       }
     },
@@ -1512,7 +1567,8 @@
       ],
       "category": "Workshop papers",
       "resources": {
-        "Webpage": "https://structural-bioinformatics.netlify.app/"
+        "Webpage": "https://structural-bioinformatics.netlify.app/",
+        "ML Anthology": "https://mlanthology.org/neuripsw/2023/didi2023neuripsw-modelling/"
       }
     },
     {
@@ -1579,14 +1635,14 @@
     "[Deep Learning in Structure-Based Drug Design](https://www.sib.swiss/training/course/20240609_CADD), tutorial, Spring School Structure-based Computer-aided Drug Design, Swiss Institute of Bioinformatics (SIB), 06/2024",
     "[SDEs and Diffusion Processes](https://sde-course.netlify.app/), lecture, Cambridge University (MPhil Advanced Computer Science), 01/2024",
     "[Structural Bioinformatics](https://structural-bioinformatics.netlify.app/), lecture, Heidelberg University (BSc Biochemistry), 10/2023",
-    "[Graph Modelling with Applications to Structural Biology](https://www.vanderschaar-lab.com/ccaim-ai-and-machine-learning-summer-school/), presentation, CCAIM AI and Machine Learning Summer School, 09/2023",
+    "Graph Modelling with Applications to Structural Biology, presentation, CCAIM AI and Machine Learning Summer School, 09/2023",
     "[Advanced Python for Scientists](https://github.com/kierandidi/advanced_python_for_scientists), lecture, Heidelberg University, 06/2023",
     "[Algorithms II](https://www.cl.cam.ac.uk/teaching/2223/Algorithm2/), supervising course on data structures and graph algorithms, Cambridge University, 03-05/2023",
     "[Algorithms I](https://www.cl.cam.ac.uk/teaching/2223/Algorithm1/), Cambridge University, 01-03/2023",
     "MLOps with PyTorch Lightning and W&B, workshop, ML Forum CSIRO Australia, 01/2023",
     "[Python for Scientists](https://github.com/kierandidi/python_for_scientists), lecture, Heidelberg University, 11/2022",
     "[Python Best Practices](https://ssciwr.github.io/Python-best-practices-course/), workshop (co-host), Scientific Software Center Heidelberg, 11/2022",
-    "[Deep Learning with PyTorch](https://ssciwr.github.io/lunch-time-python/#:~:text=Lunch%20Time%20Python%20aims%20at,will%20be%20made%20available%20afterwards.), Lunch Time Python workshop, Scientific Software Center Heidelberg, 10/2022",
+    "[Deep Learning with PyTorch](https://ssciwr.github.io/lunch-time-python/lunchtime10/lunchtime10.slides.html), Lunch Time Python workshop, Scientific Software Center Heidelberg, 10/2022",
     "[Python for Biochemists](https://github.com/kierandidi/Python_for_Biochemists), lecture, Heidelberg University, 03/2022"
   ],
   "presentations": [
@@ -1597,7 +1653,7 @@
     "The Proteina Model Family, In Silico, London (UK), 11/2026 · [Event](https://aievents.now/london/events/in-silico-006-2026-11-11)",
     "RFD4-Proteina: Biomolecular Design through Latent Reasoning, Starkly Speaking Reading Group (online), 11/2026",
     "Open tools & models at the frontier of biological science, The Next Generation Symposium (AITHYRA), Vienna (Austria), 11/2026 · [Event](https://www.aithyra.at/news/detail/aithyra-1-day-symposium-the-next-generation-ai-for-biomedical-science)",
-    "Biomolecular design through latent reasoning with RFD4-Proteina, European RosettaCon, Lisbon (Portugal), 10/2026 · [Event](https://rosettacommons.org/events/erc/schedule/)",
+    "Biomolecular design through latent reasoning with RFD4-Proteina, European RosettaCon, Lisbon (Portugal), 10/2026 · [Event](https://rosettacommons.org/2026/03/11/registrations-are-now-open-for-european-rosettacon-2026/)",
     "What we can and cannot learn from general GenAI: Universal molecular design with Proteina models, BZH, Heidelberg University (Germany), 10/2026",
     "Latent generative search unlocks de novo design of untapped biomolecular interactions at scale, EMBL, Heidelberg (Germany), 10/2026",
     "From Pixels to Proteins: Scaling Generative AI for Science, Charité, Berlin (Germany), 10/2026",
@@ -1613,7 +1669,7 @@
     "Where do we stand in protein and ligand design? (oral presentation), Computational Structural Biology Conference, EMBL Heidelberg (Germany), 12/2023 · [Event](https://www.embl.org/about/info/course-and-conference-office/events/csb23-01/)",
     "Conditional Diffusion Models for Protein Design via Doob's h-transform (poster), MoML Conference, MIT (US), 11/2023 · [Event](https://www.moml.mit.edu/moml-mit-2023)",
     "Reality Check - Evaluating Generative Models for Protein and Ligand Design (poster), Machine Learning in Drug Discovery Symposium, Broad Institute (US), 10/2023 · [Event](https://www.broadinstitute.org/machine-learning-drug-discovery-symposium/machine-learning-drug-discovery-symposium-2023)",
-    "Accessible AMR-detection tools for clinicians via cloud-based bioinformatics (oral presentation), Clinical Informatics Symposium, Melbourne (Australia), 12/2022 · [Event](https://pheedloop.com/ABACBS2022/site/CI)",
+    "Accessible AMR-detection tools for clinicians via cloud-based bioinformatics (oral presentation), Clinical Informatics Symposium, Melbourne (Australia), 12/2022 · [Event](https://www.abacbs.org/conference2022)",
     "sINSIDER: a cloud-native modular platform for kmer-based genomic analysis (oral presentation), ABACBS Conference, Melbourne (Australia), 11/2022 · [Event](https://www.abacbs.org/conference2022)",
     "Moving bioinformatics to the cloud (keynote), eSCAMPS Symposium, Cambridge (UK), 09/2022",
     "Detecting DNA integration via HPC bioinformatics pipeline (poster), R&I Conference, Sydney (Australia), 08/2022 · [Event](https://na.eventscloud.com/website/36005/home/)"
