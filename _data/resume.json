@@ -779,25 +779,6 @@
       }
     },
     {
-      "name": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
-      "url": "https://openreview.net/forum?id=PIj90T0pCO",
-      "publisher": "OpenReview",
-      "releaseDate": "2026",
-      "authors": [
-        "Yanjing Li",
-        "Shayaan Uddin",
-        "Kieran Didi",
-        "Maxwell Kazman",
-        "Nathaniel Corley",
-        "Rafael I. Brent",
-        "Rohith Krishna",
-        "Fanglei Xue",
-        "Hanqi Feng",
-        "David Baker"
-      ],
-      "category": "Preprints"
-    },
-    {
       "name": "Multimodal Latent Flow Matching for De Novo Nanobody Design",
       "url": "https://openreview.net/forum?id=9HFK96EYgl",
       "publisher": "OpenReview",
@@ -816,68 +797,6 @@
         "Arash Vahdat",
         "Karsten Kreis",
         "Emine Kucukbenli"
-      ],
-      "category": "Preprints"
-    },
-    {
-      "name": "Multi-Scenario Generative Protein Design via Preference Alignment",
-      "url": "https://openreview.net/forum?id=ZjTEBV3mT2",
-      "publisher": "OpenReview",
-      "releaseDate": "2026",
-      "authors": [
-        "Felix Faltings",
-        "Zuobai Zhang",
-        "Tomas Geffner",
-        "Tommi Jaakkola",
-        "Karsten Kreis",
-        "Arash Vahdat",
-        "Kieran Didi"
-      ],
-      "category": "Preprints"
-    },
-    {
-      "name": "Proteina-Reforza: Reinforcement Learning Protein Binder Design",
-      "url": "https://openreview.net/forum?id=nvnIYLDgTp",
-      "publisher": "OpenReview",
-      "releaseDate": "2026",
-      "authors": [
-        "Zuobai Zhang",
-        "Chaoran Cheng",
-        "Yehlin Cho",
-        "Zhonglin Cao",
-        "Guanhua He",
-        "Kieran Didi",
-        "Danny Reidenbach",
-        "Tomas Geffner",
-        "Maxim Secor",
-        "Veronika Thost",
-        "Ge Liu",
-        "William J. Greenleaf",
-        "Kristine Deibler",
-        "Emine Kucukbenli",
-        "Christian Dallago",
-        "Arash Vahdat",
-        "Karsten Kreis"
-      ],
-      "category": "Preprints"
-    },
-    {
-      "name": "Proteina-Pronto: Fast De Novo Protein Design and Structure Prediction via Distillation",
-      "url": "https://openreview.net/forum?id=DDGx4Agd4S",
-      "publisher": "OpenReview",
-      "releaseDate": "2026",
-      "authors": [
-        "Tomas Geffner*",
-        "Karsten Kreis*",
-        "Zhonglin Cao*",
-        "Kieran Didi*",
-        "Zuobai Zhang",
-        "Danny Reidenbach",
-        "Guoqing Zhou",
-        "Micha Livne",
-        "Christian Dallago",
-        "Emine Kucukbenli",
-        "Arash Vahdat"
       ],
       "category": "Preprints"
     },
@@ -1242,6 +1161,91 @@
       "resources": {
         "Code": "https://github.com/rish-16/rna-backbone-design"
       }
+    },
+    {
+      "name": "Proteina-Pronto: Fast De Novo Protein Design and Structure Prediction via Distillation",
+      "url": "https://openreview.net/forum?id=DDGx4Agd4S",
+      "publisher": "ICLR",
+      "releaseDate": "2027",
+      "authors": [
+        "Tomas Geffner*",
+        "Karsten Kreis*",
+        "Zhonglin Cao*",
+        "Kieran Didi*",
+        "Zuobai Zhang",
+        "Danny Reidenbach",
+        "Guoqing Zhou",
+        "Micha Livne",
+        "Christian Dallago",
+        "Emine Kucukbenli",
+        "Arash Vahdat"
+      ],
+      "category": "Conference papers",
+      "note": "Accepted"
+    },
+    {
+      "name": "Proteina-Reforza: Reinforcement Learning Protein Binder Design",
+      "url": "https://openreview.net/forum?id=nvnIYLDgTp",
+      "publisher": "ICLR",
+      "releaseDate": "2027",
+      "authors": [
+        "Zuobai Zhang",
+        "Chaoran Cheng",
+        "Yehlin Cho",
+        "Zhonglin Cao",
+        "Guanhua He",
+        "Kieran Didi",
+        "Danny Reidenbach",
+        "Tomas Geffner",
+        "Maxim Secor",
+        "Veronika Thost",
+        "Ge Liu",
+        "William J. Greenleaf",
+        "Kristine Deibler",
+        "Emine Kucukbenli",
+        "Christian Dallago",
+        "Arash Vahdat",
+        "Karsten Kreis"
+      ],
+      "category": "Conference papers",
+      "note": "Accepted"
+    },
+    {
+      "name": "Ctrl-P: Multi-Scenario Generative Protein Design via Preference Alignment",
+      "url": "https://openreview.net/forum?id=ZjTEBV3mT2",
+      "publisher": "ICLR",
+      "releaseDate": "2027",
+      "authors": [
+        "Felix Faltings",
+        "Zuobai Zhang",
+        "Tomas Geffner",
+        "Tommi Jaakkola",
+        "Karsten Kreis",
+        "Arash Vahdat",
+        "Kieran Didi"
+      ],
+      "category": "Conference papers",
+      "note": "Accepted"
+    },
+    {
+      "name": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+      "url": "https://openreview.net/forum?id=PIj90T0pCO",
+      "publisher": "ICLR",
+      "releaseDate": "2027",
+      "authors": [
+        "Yanjing Li",
+        "Shayaan Uddin",
+        "Kieran Didi",
+        "Maxwell Kazman",
+        "Nathaniel Corley",
+        "Rafael I. Brent",
+        "Rohith Krishna",
+        "Fanglei Xue",
+        "Hanqi Feng",
+        "David Baker"
+      ],
+      "category": "Conference papers",
+      "note": "Accepted"
     },
     {
       "name": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
