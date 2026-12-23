@@ -1262,22 +1262,26 @@
     },
     {
       "name": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
-      "url": "https://openreview.net/forum?id=PIj90T0pCO",
+      "url": "https://arxiv.org/abs/2612.33788",
       "publisher": "ICLR",
       "releaseDate": "2027",
       "authors": [
         "Yanjing Li",
         "Shayaan Uddin",
-        "Kieran Didi",
-        "Maxwell Kazman",
-        "Nathaniel Corley",
-        "Rafael I. Brent",
+        "Kieran Didi*",
+        "Maxwell W. Kazman*",
+        "Nathaniel Corley*",
+        "Rafael I. Brent*",
         "Rohith Krishna",
         "Fanglei Xue",
         "Hanqi Feng",
         "David Baker"
       ],
-      "category": "Conference papers"
+      "category": "Conference papers",
+      "resources": {
+        "PDF": "https://arxiv.org/pdf/2612.33788",
+        "OpenReview": "https://openreview.net/forum?id=PIj90T0pCO"
+      }
     },
     {
       "name": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
