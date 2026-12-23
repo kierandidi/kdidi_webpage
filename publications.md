@@ -4,7 +4,7 @@ title: Publications
 ---
 
 <div class="publication-summary">
-  <p><strong>2,216</strong> citations <span>·</span> h-index <strong>20</strong> <span>·</span> <a href="https://scholar.google.com/citations?user=KxQAWKQAAAAJ&amp;hl=en">Google Scholar</a> <time datetime="2026-12-17">17 December 2026</time></p>
+  <p><strong>2,294</strong> citations <span>·</span> h-index <strong>20</strong> <span>·</span> <a href="https://scholar.google.com/citations?user=KxQAWKQAAAAJ&amp;hl=en">Google Scholar</a> <time datetime="2026-12-23">23 December 2026</time></p>
   <p><a href="{{ '/assets/Publication_List_Kieran_Didi.pdf' | relative_url }}">Publication list (PDF)</a> <span>·</span> <a href="{{ '/assets/CV_Kieran_Didi.pdf' | relative_url }}">CV (PDF)</a></p>
 </div>
 
